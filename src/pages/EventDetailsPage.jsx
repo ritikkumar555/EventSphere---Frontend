@@ -9,7 +9,7 @@ import { toast } from "sonner";
 const Modes = {
   "in-person": "In-Person Gathering",
   online: "Online Conclave",
-  hybird: "Hybird Format",
+  hybrid: "Hybrid Format",
 };
 
 export default function EventDetailsPage() {
@@ -242,7 +242,9 @@ export default function EventDetailsPage() {
           </section>
 
           {/* Reviews section */}
-          <EventReviewSection reviews={reviews} />
+          <EventReviewSection reviews={reviews} 
+          averageRating={event.averageRating} 
+          numReviews={event.numReviews} />
         </div>
 
         {/* Right Column: Sticky Booking Ticket Card */}
