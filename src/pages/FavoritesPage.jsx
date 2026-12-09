@@ -28,7 +28,7 @@ export default function FavoritesPage() {
           className=" text-stone-500 hover:text-rose-600"
           onClick={() => {
             if (window.confirm("Clear all saved bookmarks?")) {
-              dispatch(clearFavorties())
+              dispatch(clearFavorites())
               toast.info("Saved collection cleared")
             }
           }}
