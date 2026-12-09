@@ -9,7 +9,6 @@ const favoriteSlice = createSlice({
         toggleFavorites(state, action) 
         {
             const event = action.payload;
-            console.log(event);
             const existingEvent = state.items.find(
             (e) => (e.id || e._id) === (event.id || event._id),
             );
@@ -25,7 +24,10 @@ const favoriteSlice = createSlice({
             }
         },
         removeFavorites(state){},
-        clearFavorites(state){}
+        clearFavorites(state)
+        {
+            state.items = [];
+        },
     }
 
 })
